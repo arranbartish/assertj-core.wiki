@@ -1,0 +1,1 @@
+This wiki is where I can keep notes and observations for the future me
